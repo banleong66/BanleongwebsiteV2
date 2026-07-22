@@ -1,0 +1,22 @@
+# Cloudflare Pages response headers (deploys automatically)
+# Format: route  Header-Name: value
+# Applied at the edge for every request served by this Pages project.
+
+# Security & privacy headers for the whole site
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+  Cross-Origin-Resource-Policy: same-origin
+  X-XSS-Protection: 1; mode=block
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+# Content-Security-Policy: lock down sources to what the site actually uses.
+# Allows same-origin assets, Google Maps iframes, and the WhatsApp/web links.
+# Inline scripts/styles are permitted (site uses inline JSON-LD + inline critical JS).
+  Content-Security-Policy: default-src 'self'; img-src 'self' data: https://maps.google.com https://maps.gstatic.com https://www.google.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self' https://api.banleongpawnshop.sg; frame-src https://www.google.com https://maps.google.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+
+# HSTS on the canonical host (max-age 1 year, include subdomains, preload-ready)
+https://www.banleongpawnshop.sg/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains

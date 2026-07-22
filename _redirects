@@ -1,0 +1,12 @@
+﻿# Cloudflare Pages redirects (deploys automatically)
+# Format: source  target  [status]
+# 301 = permanent redirect
+
+# Apex -> www (force canonical host)
+http://banleongpawnshop.sg/*  https://www.banleongpawnshop.sg/:splat  301
+https://banleongpawnshop.sg/*  https://www.banleongpawnshop.sg/:splat  301
+
+# Renewal paths -> live portal
+/online-renewal.html  https://www.online-banleong.com/  301
+/renewal-dashboard.html  https://www.online-banleong.com/  301
+/renewal-flow.html  https://www.online-banleong.com/  301

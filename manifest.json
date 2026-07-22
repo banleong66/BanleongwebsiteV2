@@ -1,0 +1,37 @@
+{
+    "name":  "Ban Leong Pawnshop",
+    "short_name":  "BL Online",
+    "description":  "Licensed Singapore pawnbroker since 2006. Pawn, buy and sell gold, jewellery and Rolex watches.",
+    "start_url":  "./",
+    "scope":  "./",
+    "display":  "standalone",
+    "background_color":  "#f7f8fa",
+    "theme_color":  "#121317",
+    "lang":  "en-SG",
+    "icons":  [
+                  {
+                      "src":  "assets/img/favicon.svg",
+                      "sizes":  "any",
+                      "type":  "image/svg+xml",
+                      "purpose":  "any"
+                  },
+                  {
+                      "src":  "assets/img/icon-banleong-192.png",
+                      "sizes":  "192x192",
+                      "type":  "image/png",
+                      "purpose":  "any"
+                  },
+                  {
+                      "src":  "assets/img/icon-banleong-512.png",
+                      "sizes":  "512x512",
+                      "type":  "image/png",
+                      "purpose":  "any"
+                  },
+                  {
+                      "src":  "assets/img/icon-banleong-maskable-512.png",
+                      "sizes":  "512x512",
+                      "type":  "image/png",
+                      "purpose":  "maskable"
+                  }
+              ]
+}

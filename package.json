@@ -1,0 +1,22 @@
+{
+  "name": "ban-leong-redesign",
+  "version": "1.0.0",
+  "description": "A fully static, production-ready website for Ban Leong Pawnshop, built to deploy on\r GitHub Pages with **no build step** and **no server-side code**.",
+  "main": "_validate.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/banleong66/banleongpawnshop.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/banleong66/banleongpawnshop/issues"
+  },
+  "homepage": "https://github.com/banleong66/banleongpawnshop#readme",
+  "dependencies": {
+    "sharp": "^0.35.3"
+  }
+}

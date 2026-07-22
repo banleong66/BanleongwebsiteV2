@@ -1,0 +1,11 @@
+﻿# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Node (if any tooling added later)
+node_modules/
+
+# Local QA-only preview (not deployed)
+_qa/
